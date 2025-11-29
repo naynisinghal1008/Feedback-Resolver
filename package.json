@@ -1,0 +1,50 @@
+{
+  "name": "feedback-resolver",
+  "version": "1.0.0",
+  "description": "AI-powered Gmail analysis and automated reply system with intelligent email responses",
+  "main": "src/index.js",
+  "bin": {
+    "feedback-resolver": "./bin/feedback-resolver.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node bin/feedback-resolver.js",
+    "dev": "node --inspect bin/feedback-resolver.js"
+  },
+  "keywords": [
+    "gmail",
+    "email",
+    "ai",
+    "automation",
+    "cli",
+    "analysis",
+    "replies",
+    "assistant"
+  ],
+  "author": "Nayni Singhal",
+  "license": "MIT",
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/naynisinghal1008/Feedback-Resolver.git"
+  },
+  "bugs": {
+    "url": "https://github.com/naynisinghal1008/Feedback-Resolver/issues"
+  },
+  "homepage": "https://github.com/naynisinghal1008/Feedback-Resolver#readme",
+  "dependencies": {
+    "commander": "^11.0.0",
+    "inquirer": "^9.0.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "axios": "^1.6.0",
+    "@juspay/neurolink": "latest",
+    "dotenv": "^16.3.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
